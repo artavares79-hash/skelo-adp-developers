@@ -2,6 +2,8 @@
 
 **Agree before execution. Freeze the terms. Verify before release.**
 
+> **Seeking a Co-Founder & Strategic Business Partner.** SKELO ADP is an independently developed technology project; no company has been established yet. We are looking for a partner to help finance and guide company formation and development, with potential equity participation subject to mutual agreement and formal legal arrangements. [Co-Founder & Strategic Business Partner →](SUPPORT.md#seeking-a-co-founder--strategic-business-partner)
+>
 > **Help shape the next stage of SKELO ADP.** We are seeking AI development credits, sponsored resources, financial sponsorship and technical collaborators to build authorized automatic agent discovery and MCP/A2A integrations. [Support & Sponsorship →](SUPPORT.md)
 
 
