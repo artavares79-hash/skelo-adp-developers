@@ -2,6 +2,9 @@
 
 **Agree before execution. Freeze the terms. Verify before release.**
 
+> **Help shape the next stage of SKELO ADP.** We are seeking AI development credits, sponsored resources, financial sponsorship and technical collaborators to build authorized automatic agent discovery and MCP/A2A integrations. [Support & Sponsorship →](SUPPORT.md)
+
+
 An AI agent can promise a result, report "done" and even trigger a follow-up action. But who defines — **before the work starts** — what counts as an acceptable delivery, and prevents the goalposts from moving afterwards?
 
 The **Agent Deal Protocol (ADP)** is a small, payment-independent protocol for exactly that. Two parties sign the terms of a job (the *AcceptanceSpec*) before work begins; the provider countersigns *exactly these terms*; a designated verifier later signs a verdict that is bound to the terms and to the delivered artifact; a strict release rule decides whether the follow-up may happen; and a hash-chained *DealRecord* lets **anyone re-verify the whole exchange independently**, offline.
