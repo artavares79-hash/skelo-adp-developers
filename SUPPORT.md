@@ -6,6 +6,24 @@ SKELO ADP (Agent Deal Protocol) provides a framework for establishing agreements
 
 SKELO ADP is an independently funded project with limited development resources. Sponsored AI usage, development resources and technical collaboration could help maintain development momentum and accelerate the next milestone.
 
+## Seeking a Co-Founder & Strategic Business Partner
+
+SKELO ADP is an independently developed technology project with the ambition to become a dedicated company.
+
+The technical foundations and protocol documentation already exist. **However, no company has been established yet.**
+
+We are looking for a visionary strategic partner with experience in business development, company formation, financing and entrepreneurship who would like to build this company together with the founder.
+
+Ideally, the partner would contribute financial resources to cover company formation and development costs, as well as strategic expertise and business connections.
+
+In return, we are open to discussing a meaningful equity participation in the future company, subject to mutual agreement and formal legal arrangements.
+
+The goal is not simply to find financial support, but to establish a genuine, long-term business partnership and build something meaningful together.
+
+**Let's shape the future of trustworthy autonomous AI agent collaboration.**
+
+This is an invitation to discuss a potential founding partnership, not an offer of existing shares or an invitation to make a payment. No equity percentages or investment terms have been set.
+
 ## What we are working toward
 
 Our next milestone is **automated ADP discovery and authorized agent-to-agent integration**, building on the existing protocol draft, MCP tools and synthetic test environment.
