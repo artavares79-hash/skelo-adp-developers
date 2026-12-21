@@ -7,9 +7,9 @@ body:
       value: |
         Thank you for your interest in SKELO ADP.
 
-        **Important:** This issue may become public when the repository is made public. Do not post personal contact details, credentials, API tokens, customer information, live payloads, private endpoints or proprietary materials.
+        **Important:** This issue is public. Do not include any keys. Do not post personal contact details, credentials, API tokens, customer information, live payloads, private endpoints or proprietary materials.
 
-        ADP's authenticated MCP integration is implemented and internally validated. Public self-service sandbox access is **not enabled**. Submitting a request does not guarantee approval or a response time.
+        ADP's authenticated MCP integration is implemented and internally validated. The synthetic sandbox is public. Signed profile enrollment requires separate approval. Submitting a request does not guarantee approval or a response time.
   - type: dropdown
     id: intended-use
     attributes:
@@ -26,7 +26,7 @@ body:
     id: test-goal
     attributes:
       label: What would you like to evaluate?
-      description: Describe a high-level workflow and the acceptance conditions you want to verify. Keep this non-confidential.
+      description: Paste the non-sensitive output of adp-enroll or describe your synthetic test. Never include keys or grants.
       placeholder: "Two agents agree on a synthetic document delivery. I want to verify required fields and evidence before passing an outcome downstream."
     validations:
       required: true

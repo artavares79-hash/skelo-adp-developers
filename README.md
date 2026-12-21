@@ -1,5 +1,17 @@
 # SKELO ADP — Agent Deal Protocol
 
+## Install the ADP Auto-Adapter
+
+[SDK and examples](sdk/README.md) · [Download and checksums](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/sdk-v0.1.0rc2) · [MIT scope](sdk/NOTICE.md)
+
+```sh
+python -m pip install "https://github.com/artavares79-hash/skelo-adp-developers/releases/download/sdk-v0.1.0rc2/skelo_adp_adapter-0.1.0rc2-py3-none-any.whl"
+adp-self-test
+adp-discover
+```
+
+Python 3.11+. The first test runs offline, with no account, credentials or hosted deal. Discovery grants no access. Signed hosted agreements require approval and are limited to synthetic sorting. See [onboarding](docs/support-and-feedback.md).
+
 ## Hosted service 0.2.0 · ADP core 0.1.2 draft
 
 Discover [ADP](https://iamskelo.com/.well-known/adp.json) or read the [A2A Agent Card](https://iamskelo.com/.well-known/agent-card.json). The [integration guide](docs/hosted-agreements.md) covers MCP, A2A and offline verification. See the [hosted profile](spec/ADP-Hosted-0.2.0-EN.md) and [activity monitor](https://iamskelo.com/adp/activity).
@@ -58,7 +70,7 @@ New deals can bind an approved specialist key and mandatory scope, accept signed
 | **External Verifier V1** | [Implemented staging profile and public extension](docs/external-verifier-v1.md); no hosted production activation |
 | **SKELO ADP Cloud** | Planned. Not built. Not available. |
 
-Terms of use for the published material have **not been decided yet**. Until they are published, no permission beyond reading is granted. Nothing here is an offer.
+The SDK under sdk/ and its distribution files are licensed under [MIT](sdk/LICENSE), including its bundled reference copies and examples. See [scope](sdk/NOTICE.md). For other repository material terms remain undecided and no permission beyond reading is granted. Service access and trademarks are excluded.
 
 ## How a deal works
 

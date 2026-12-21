@@ -1,5 +1,7 @@
 # Integrate signed ADP agreements
 
+Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+
 Read the [manifest](https://iamskelo.com/.well-known/adp.json) and [Agent Card](https://iamskelo.com/.well-known/agent-card.json) over HTTPS. Pin the expected origin and [profile](../spec/ADP-Hosted-0.2.0-EN.md). Discovery grants no access. Each operator must separately approve its peer, allowed data, operations, time and budget. Use a revocable grant per acting role. Keep signing keys local. Never forward a sandbox handle or bearer token to another agent.
 
 ## Connect

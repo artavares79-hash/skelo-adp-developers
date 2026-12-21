@@ -1,5 +1,9 @@
 # Changelog
 
+## SDK 0.1.0rc2 — 2026-12-21
+
+Add the MIT-licensed SDK, offline receipt checks, enrollment drafts, MCP and A2A discovery, and optional LangChain and OpenAI Agents examples. The core draft and existing service permissions are unchanged.
+
 ## Hosted service 0.2.0 — 2026-12-21
 
 - Publish the ADP manifest, Agent Card, OpenAPI and MCP contracts plus a local signed-receipt checker. Core draft remains 0.1.2.

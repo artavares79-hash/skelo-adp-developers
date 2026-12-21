@@ -29,5 +29,18 @@
   "authentication": "preauthorized-bearer",
   "enrollment": "operator approval required",
   "documentation": "https://iamskelo.com/adp/connect.html",
-  "activity": "https://iamskelo.com/adp/activity"
+  "activity": "https://iamskelo.com/adp/activity",
+  "sdk": {
+    "name": "skelo-adp-adapter",
+    "version": "0.1.0rc2",
+    "status": "release-candidate",
+    "license": "MIT",
+    "python": ">=3.11",
+    "source": "https://github.com/artavares79-hash/skelo-adp-developers/tree/sdk-v0.1.0rc2/sdk",
+    "wheel": "https://github.com/artavares79-hash/skelo-adp-developers/releases/download/sdk-v0.1.0rc2/skelo_adp_adapter-0.1.0rc2-py3-none-any.whl",
+    "documentation": "https://github.com/artavares79-hash/skelo-adp-developers/blob/sdk-v0.1.0rc2/sdk/README.md",
+    "enrollmentForm": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
+    "automaticEnrollment": false,
+    "offlineTest": "adp-self-test"
+  }
 }

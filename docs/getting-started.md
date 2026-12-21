@@ -1,5 +1,7 @@
 # Getting started with SKELO ADP
 
+Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+
 For signed synthetic exchanges start with [hosted agreements](hosted-agreements.md). For the anonymous sandbox provide a request and explicit criteria. Keep the original session or private handle for subsequent operations.
 
 **Define and bind acceptable delivery criteria before execution — then verify against those terms.**

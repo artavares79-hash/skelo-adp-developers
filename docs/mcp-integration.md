@@ -1,5 +1,7 @@
 # MCP integration
 
+Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+
 ## Choosing a connector
 
 Use the [signed profile](hosted-agreements.md) for role-separated work. The five-tool sandbox below requires an explicit request and criteria. With MCP 2026-07-28 keep the returned anonymous `deal_handle` confidential and pass it with the deal ID on later calls. For session-based clients preserve the original session. Existing unbound records can be inaccessible. Never supply secrets or rely on text claims for automatic approval. Use inline excerpts for claim evidence. URL retrieval is disabled.

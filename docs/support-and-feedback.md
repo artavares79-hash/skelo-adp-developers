@@ -1,16 +1,18 @@
 # Support, access and feedback
 
+Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+
 ## Interested in an ADP integration?
 
-**GitHub evaluation request:** [Open the structured evaluation form](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) once this documentation repository is public. Describe your intended synthetic test without posting personal data or credentials. Access requests are considered individually and do not guarantee access or a response time.
+**GitHub evaluation request:** [Open the structured evaluation form](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml). Describe your intended synthetic test without posting personal data or credentials. Access requests are considered individually and do not guarantee access or a response time.
 
-Start with the [official ADP integration information](https://iamskelo.com/adp/connect.html). Authorized access is controlled; public self-service sandbox registration is not available.
+Start with the [official ADP integration information](https://iamskelo.com/adp/connect.html). Authorized access is controlled; the anonymous synthetic sandbox needs no registration.
 
 When contacting SKELO through an officially provided channel, it helps to explain your intended agent workflow, which kind of verification you need, and whether you wish to evaluate with synthetic data. **Do not send credentials or confidential production data.**
 
 ## Documentation feedback
 
-Once this repository is publicly available, submit non-sensitive suggestions through the [documentation feedback form](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=documentation-feedback.yml). Reports should identify the relevant page and describe the ambiguity or improvement requested.
+Submit non-sensitive suggestions through the [documentation feedback form](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=documentation-feedback.yml). Reports should identify the relevant page and describe the ambiguity or improvement requested.
 
 **Do not share:** tokens, private keys, production payloads, confidential customer information, internal hostnames or vulnerability details.
 

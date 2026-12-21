@@ -1,5 +1,7 @@
 # Status and roadmap
 
+Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+
 **21 December 2026** — [Hosted 0.2.0](hosted-agreements.md) adds discovery, signed ordered items and an offline verifier. The separate External Verifier V1 staging snapshot remains inactive. Registry publication, general-purpose verification and independent operator trials remain open.
 
 Current state of the protocol work:

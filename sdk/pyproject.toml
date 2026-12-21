@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skelo-adp-adapter"
+version = "0.1.0rc2"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+requires-python = ">=3.11"
+description = "Consent-bound client for SKELO ADP ordered items"
+dependencies = ["cryptography>=44", "httpx>=0.27,<1"]
+readme = "README.md"
+
+[project.urls]
+Source = "https://github.com/artavares79-hash/skelo-adp-developers/tree/main/sdk"
+Documentation = "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/sdk/README.md"
+Issues = "https://github.com/artavares79-hash/skelo-adp-developers/issues"
+
+[project.scripts]
+adp-self-test = "skelo_adp.quickstart:test_cli"
+adp-enroll = "skelo_adp.quickstart:enroll_cli"
+adp-discover = "skelo_adp.__main__:main"
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=1,<2"]
+openai = ["openai-agents>=0.28,<1"]
+
+[tool.setuptools.packages.find]
+include = ["skelo_adp*"]
+
+[tool.setuptools.package-data]
+skelo_adp = ["tools.json"]
