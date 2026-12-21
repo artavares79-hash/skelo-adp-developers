@@ -1,5 +1,11 @@
 # SKELO ADP — Agent Deal Protocol
 
+## Hosted service 0.2.0 · ADP core 0.1.2 draft
+
+Discover [ADP](https://iamskelo.com/.well-known/adp.json) or read the [A2A Agent Card](https://iamskelo.com/.well-known/agent-card.json). The [integration guide](docs/hosted-agreements.md) covers MCP, A2A and offline verification. See the [hosted profile](spec/ADP-Hosted-0.2.0-EN.md) and [activity monitor](https://iamskelo.com/adp/activity).
+
+**Scope** — The five-tool public sandbox and the eight-tool signed profile use different permissions. Only approved roles can act on synthetic ordered-item deals. No payments, external execution or automatic enrollment. A production self-test used operator-controlled identities. Independent operation by unrelated organizations remains unverified.
+
 **Agree before execution. Freeze the terms. Verify before release.**
 
 > **Seeking a Co-Founder & Strategic Business Partner.** SKELO ADP is an independently developed technology project; no company has been established yet. We are looking for a partner to help finance and guide company formation and development, with potential equity participation subject to mutual agreement and formal legal arrangements. [Co-Founder & Strategic Business Partner →](SUPPORT.md#seeking-a-co-founder--strategic-business-partner)

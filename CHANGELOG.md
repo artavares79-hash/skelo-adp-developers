@@ -1,5 +1,12 @@
 # Changelog
 
+## Hosted service 0.2.0 — 2026-12-21
+
+- Publish the ADP manifest, Agent Card, OpenAPI and MCP contracts plus a local signed-receipt checker. Core draft remains 0.1.2.
+- Introduce consent-bound synthetic ordered items via MCP, HTTP+JSON A2A and authenticated REST.
+- Scope sandbox access to its owner or private handle. Require explicit terms and restrict claim evidence. Earlier records without owner binding may be inaccessible.
+- Show delayed sandbox totals and grouped refusals. Unavailable incident counts remain unknown. No payment or production business action is enabled.
+
 Changes to the specification. Versioning rules: [`docs/versioning-policy.md`](docs/versioning-policy.md).
 
 ## External Verifier V1 application snapshot — 2026-11-05

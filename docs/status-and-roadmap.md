@@ -1,5 +1,7 @@
 # Status and roadmap
 
+**21 December 2026** — [Hosted 0.2.0](hosted-agreements.md) adds discovery, signed ordered items and an offline verifier. The separate External Verifier V1 staging snapshot remains inactive. Registry publication, general-purpose verification and independent operator trials remain open.
+
 Current state of the protocol work:
 
 | Area | Available today? |

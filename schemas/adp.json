@@ -1,0 +1,33 @@
+{
+  "name": "SKELO Agent Deal Protocol",
+  "serviceVersion": "0.2.0",
+  "core": "0.1.2-draft",
+  "agentCard": "https://iamskelo.com/adp/.well-known/agent-card.json",
+  "openapi": "https://iamskelo.com/adp/openapi.json",
+  "mcp": "https://iamskelo.com/adp/agreements/mcp",
+  "versions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26"
+  ],
+  "sandbox": {
+    "anonymous": "https://iamskelo.com/adp/mcp-public",
+    "oauth": "https://iamskelo.com/adp/mcp",
+    "scope": "synthetic-only",
+    "automaticRelease": false
+  },
+  "profile": "urn:skelo:adp:ordered-items:1",
+  "operations": [
+    "sort",
+    "sort-unique"
+  ],
+  "dataClass": "synthetic",
+  "effect": "local-archive",
+  "payments": false,
+  "requiresConsent": true,
+  "authentication": "preauthorized-bearer",
+  "enrollment": "operator approval required",
+  "documentation": "https://iamskelo.com/adp/connect.html",
+  "activity": "https://iamskelo.com/adp/activity"
+}

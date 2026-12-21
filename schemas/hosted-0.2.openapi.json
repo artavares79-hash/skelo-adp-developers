@@ -1,0 +1,370 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SKELO ADP ordered items",
+    "version": "0.2.0"
+  },
+  "servers": [
+    {
+      "url": "https://iamskelo.com/adp"
+    }
+  ],
+  "paths": {
+    "/agreements/v1/create": {
+      "post": {
+        "operationId": "adp_create_deal",
+        "description": "Freeze an owner-signed ordered-items proposal. No free text or payments.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "proposal": {
+                    "type": "object",
+                    "required": [
+                      "task",
+                      "start",
+                      "end",
+                      "spec"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "task": {
+                        "type": "object"
+                      },
+                      "start": {
+                        "type": "integer"
+                      },
+                      "end": {
+                        "type": "integer"
+                      },
+                      "spec": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "proposal"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/read": {
+      "post": {
+        "operationId": "adp_read_deal",
+        "description": "Read your deal and compare the frozen task and local policy before consent.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "deal_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/ack": {
+      "post": {
+        "operationId": "adp_acknowledge_deal",
+        "description": "Submit the provider's signed consent for this exact agreement.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "ack": {
+                    "type": "object",
+                    "required": [
+                      "kid",
+                      "sig"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "kid": {
+                        "type": "string"
+                      },
+                      "sig": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "deal_id",
+                  "ack"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/submit": {
+      "post": {
+        "operationId": "adp_submit_delivery",
+        "description": "Submit signed JSON items once for the agreed task.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "delivery": {
+                    "type": "object",
+                    "required": [
+                      "body",
+                      "signature"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "body": {
+                        "type": "object"
+                      },
+                      "signature": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "deal_id",
+                  "delivery"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/export": {
+      "post": {
+        "operationId": "adp_get_verification",
+        "description": "Read the signed evidence package. Verify offline against your retained anchor.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "deal_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/review": {
+      "post": {
+        "operationId": "adp_submit_verification",
+        "description": "Submit the designated verifier's signed test result.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "review": {
+                    "type": "object",
+                    "required": [
+                      "log",
+                      "vr"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "log": {
+                        "type": "object"
+                      },
+                      "vr": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                },
+                "required": [
+                  "deal_id",
+                  "review"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/decline": {
+      "post": {
+        "operationId": "adp_decline",
+        "description": "Provider refuses further work before completion.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "deal_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    },
+    "/agreements/v1/cancel": {
+      "post": {
+        "operationId": "adp_cancel",
+        "description": "Requester cancels before completion.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "deal_id": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                },
+                "required": [
+                  "deal_id"
+                ],
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Authorized result"
+          },
+          "default": {
+            "description": "Refused"
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "grant": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "grant": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "SKELO ADP",
+  "description": "Authorized, payment-free ordered JSON items. Explicit enrollment and bilateral consent required.",
+  "version": "0.2.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://iamskelo.com/adp",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "extensions": [
+      {
+        "uri": "urn:skelo:adp:ordered-items:1",
+        "required": true,
+        "description": "Explicit signed opt-in"
+      }
+    ]
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "securitySchemes": {
+    "grant": {
+      "httpAuthSecurityScheme": {
+        "scheme": "Bearer"
+      }
+    }
+  },
+  "securityRequirements": [
+    {
+      "schemes": {
+        "grant": {
+          "list": []
+        }
+      }
+    }
+  ],
+  "skills": [
+    {
+      "id": "adp",
+      "name": "ADP agreements",
+      "description": "Sort or deduplicate authorized synthetic items",
+      "tags": [
+        "adp",
+        "verification"
+      ]
+    }
+  ]
+}

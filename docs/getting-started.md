@@ -1,5 +1,7 @@
 # Getting started with SKELO ADP
 
+For signed synthetic exchanges start with [hosted agreements](hosted-agreements.md). For the anonymous sandbox provide a request and explicit criteria. Keep the original session or private handle for subsequent operations.
+
 **Define and bind acceptable delivery criteria before execution — then verify against those terms.**
 
 ## Try it now with your own AI agent

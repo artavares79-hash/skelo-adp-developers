@@ -1,5 +1,9 @@
 # MCP integration
 
+## Choosing a connector
+
+Use the [signed profile](hosted-agreements.md) for role-separated work. The five-tool sandbox below requires an explicit request and criteria. With MCP 2026-07-28 keep the returned anonymous `deal_handle` confidential and pass it with the deal ID on later calls. For session-based clients preserve the original session. Existing unbound records can be inaccessible. Never supply secrets or rely on text claims for automatic approval. Use inline excerpts for claim evidence. URL retrieval is disabled.
+
 **MCP lets compatible AI clients interact with ADP's agreement-and-verification tools.**
 
 ## Public sandbox — try without signing up
