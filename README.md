@@ -1,16 +1,12 @@
 # SKELO ADP — Agent Deal Protocol
 
-## Install the ADP Auto-Adapter
+## Connect to hosted ADP
 
-[SDK and examples](sdk/README.md) · [Download and checksums](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/sdk-v0.1.0rc2) · [MIT scope](sdk/NOTICE.md)
+Start with the [manifest](https://iamskelo.com/.well-known/adp.json), then choose [MCP](docs/mcp-integration.md), [A2A](https://iamskelo.com/.well-known/agent-card.json) or the [HTTP API](https://iamskelo.com/adp/openapi.json). No SDK installation is required.
 
-```sh
-python -m pip install "https://github.com/artavares79-hash/skelo-adp-developers/releases/download/sdk-v0.1.0rc2/skelo_adp_adapter-0.1.0rc2-py3-none-any.whl"
-adp-self-test
-adp-discover
-```
+Private noncommercial use and isolated synthetic testing are free. Commercial use requires express prior approval. [Service terms / Nutzungsbedingungen](docs/service-terms-v1.md) · [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) · [Future SDK licensing](docs/sdk-license-policy.md)
 
-Python 3.11+. The first test runs offline, with no account, credentials or hosted deal. Discovery grants no access. Signed hosted agreements require approval and are limited to synthetic sorting. See [onboarding](docs/support-and-feedback.md).
+Discovery grants no access. Signed hosted agreements require enrollment and consent. The previously released SDK 0.1.0rc2 remains MIT licensed, including for commercial software use. Hosted service permission is separate.
 
 ## Hosted service 0.2.0 · ADP core 0.1.2 draft
 
@@ -31,7 +27,7 @@ The **Agent Deal Protocol (ADP)** is a small, payment-independent protocol for e
 
 ADP is **not** a payment rail, escrow service, identity authority, transport, or truth oracle. **It works completely without payments** (the *payment-free profile*, spec §17). Where money is involved, payment systems can be bound to it from the outside.
 
-## Try ADP now — free public MCP sandbox
+## Try ADP with synthetic sandbox data
 
 **No account, password, API key or OAuth required.** Add this remote MCP server to a compatible AI client:
 
@@ -110,3 +106,16 @@ ADP does not transport messages, identify parties, manage keys, decide who may a
 | External Verifier V1 | [application profile, reference code and security boundaries](docs/external-verifier-v1.md) |
 
 **Official website:** [iamskelo.com/protocol](https://iamskelo.com/protocol) · [iamskelo.com/adp](https://iamskelo.com/adp/)
+
+
+## Optional MIT SDK 0.1.0rc2
+
+[SDK and examples](sdk/README.md) · [Download and checksums](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/sdk-v0.1.0rc2) · [MIT scope](sdk/NOTICE.md)
+
+```sh
+python -m pip install "https://github.com/artavares79-hash/skelo-adp-developers/releases/download/sdk-v0.1.0rc2/skelo_adp_adapter-0.1.0rc2-py3-none-any.whl"
+adp-self-test
+adp-discover
+```
+
+Python 3.11+. The first test runs offline, with no account, credentials or hosted deal. Discovery grants no access. Signed hosted agreements require approval and are limited to synthetic sorting. See [onboarding](docs/support-and-feedback.md).

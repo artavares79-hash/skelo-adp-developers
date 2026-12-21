@@ -2,7 +2,9 @@
   "openapi": "3.1.0",
   "info": {
     "title": "SKELO ADP ordered items",
-    "version": "0.2.0"
+    "version": "0.2.0",
+    "termsOfService": "https://iamskelo.com/adp/terms",
+    "description": "Synthetic sorting only. Private noncommercial use and isolated tests are free. Commercial use requires express prior approval. Enrollment and consent required."
   },
   "servers": [
     {

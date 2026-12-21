@@ -1,5 +1,9 @@
 # Changelog
 
+## Hosted use policy 1.0 — 2026-12-21
+
+Prioritize hosted interfaces and publish service terms and machine-readable access information. Existing MIT grants remain unchanged. Future restricted SDK material must be explicitly identified. No SDK release or relicensing of existing code.
+
 ## SDK 0.1.0rc2 — 2026-12-21
 
 Add the MIT-licensed SDK, offline receipt checks, enrollment drafts, MCP and A2A discovery, and optional LangChain and OpenAI Agents examples. The core draft and existing service permissions are unchanged.

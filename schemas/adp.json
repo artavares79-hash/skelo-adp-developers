@@ -42,5 +42,26 @@
     "enrollmentForm": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
     "automaticEnrollment": false,
     "offlineTest": "adp-self-test"
-  }
+  },
+  "servicePolicy": {
+    "version": "1.0",
+    "terms": "https://iamskelo.com/adp/terms",
+    "freeUses": [
+      "private-noncommercial",
+      "isolated-synthetic-evaluation"
+    ],
+    "commercialUse": "prior-explicit-approval-required",
+    "approvalRequest": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
+    "discoveryGrantsAccess": false,
+    "credentialsImplyCommercialApproval": false,
+    "automaticAcceptance": false,
+    "unknownPurpose": "stop-and-clarify"
+  },
+  "interfaces": {
+    "mcp": "https://iamskelo.com/adp/agreements/mcp",
+    "a2a": "https://iamskelo.com/adp/message:send",
+    "rest": "https://iamskelo.com/adp/agreements/v1",
+    "openapi": "https://iamskelo.com/adp/openapi.json"
+  },
+  "preferredIntegration": "hosted-interfaces"
 }

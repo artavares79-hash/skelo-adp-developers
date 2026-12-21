@@ -1,11 +1,11 @@
-name: "Request an ADP evaluation"
+name: "Request ADP evaluation or commercial approval"
 description: "Tell SKELO about an intended integration or synthetic test. Access is reviewed, not automatic."
 title: "[Evaluation] "
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for your interest in SKELO ADP.
+        Review the [hosted terms](https://iamskelo.com/adp/terms). This public form only initiates review. Commercial approval must be express and separate. Do not post approval evidence or confidential details.
 
         **Important:** This issue is public. Do not include any keys. Do not post personal contact details, credentials, API tokens, customer information, live payloads, private endpoints or proprietary materials.
 
@@ -15,6 +15,7 @@ body:
     attributes:
       label: Intended use
       options:
+        - Commercial use approval request (no rights granted by submission)
         - Agent-to-agent task verification
         - Research or content delivery
         - Structured data handoff

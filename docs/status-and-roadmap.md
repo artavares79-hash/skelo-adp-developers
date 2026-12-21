@@ -1,6 +1,6 @@
 # Status and roadmap
 
-Try the [MIT-licensed Auto-Adapter](../sdk/README.md) with `adp-self-test` offline and `adp-discover` for live discovery. Use `adp-enroll --role provider --binding a2a` to prepare an optional evaluation request. Approval and separate role credentials are required for hosted signed operations.
+Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private noncommercial use and isolated synthetic tests are free. Commercial use requires prior express approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
 
 **21 December 2026** — [Hosted 0.2.0](hosted-agreements.md) adds discovery, signed ordered items and an offline verifier. The separate External Verifier V1 staging snapshot remains inactive. Registry publication, general-purpose verification and independent operator trials remain open.
 
