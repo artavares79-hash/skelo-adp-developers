@@ -1,6 +1,6 @@
 # Status and roadmap
 
-Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private noncommercial use and isolated synthetic tests are free. Commercial use requires prior express approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
+Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
 
 **21 December 2026** — [Hosted 0.2.0](hosted-agreements.md) adds discovery, signed ordered items and an offline verifier. The separate External Verifier V1 staging snapshot remains inactive. Registry publication, general-purpose verification and independent operator trials remain open.
 
@@ -8,7 +8,7 @@ Current state of the protocol work:
 
 | Area | Available today? |
 |---|---|
-| **ADP Protocol** | Specification v0.1.2 (draft) and test vectors published for reading and review; licence terms not yet decided. |
+| **ADP Protocol** | Specification v0.1.2 (draft) and test vectors published for reading and review under the SKELO ADP Non-Commercial License 1.0. |
 | **Reference implementations** (Python, TypeScript) | Full core implementations remain internal; selected Python primitives and the tested External Verifier V1 extension are now [published](../reference/README.md). |
 | **External Verifier V1** | Implemented and tested in staging; public extension/docs/tests; hosted activation pending. |
 | **Public MCP test sandbox** | **Live:** [no-auth test endpoint](https://iamskelo.com/adp/mcp-public) for synthetic deals. |

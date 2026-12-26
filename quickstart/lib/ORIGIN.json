@@ -1,0 +1,173 @@
+{
+ "note": "Verbatim copies of the HARDENED ADP v0.1.2 reference implementations (python-reference-v012-hardened/adp, typescript-reference-v012-hardened/src + dist/src). Not re-implemented. The only difference from the internal reference is one comment line in lib/python/adp/dealrecord.py (an internal file path in a comment was replaced); code is unchanged.",
+ "files": {
+  "lib/python/adp/__init__.py": {
+   "sha256": "f3d4a6b43d89f24ab997537aa84e1da2a8dd64f246ddde4a2d4262dc6c78d268",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/canonical.py": {
+   "sha256": "bee137bbad1564b0f7e7de48e3fcbc419278e3c1153cf84213a6d2cfc6a8fe12",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/crypto.py": {
+   "sha256": "b7d419ba9d3e8f86550c685a1663c82a91b9cb1d62dc810fd54177d7765bb029",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/dealrecord.py": {
+   "sha256": "8e523e47fd0b5ad640dd10f11d9b14c01bf1a36746fdb1672eb6085f1f0c3e0e",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/errors.py": {
+   "sha256": "0463e596bf7281ee14d35b5fa0a85ce93fad06d0fdd18e072d9c3a588b32c812",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/models.py": {
+   "sha256": "5c51385ed4233c57091780246709452ce27a42ceae2b45b8380f536244f85de6",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/persistence.py": {
+   "sha256": "540b6ccec90141313dad270b0d144f8938f64277515cba25f14d2086b68bbc9c",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/settlement.py": {
+   "sha256": "ab16e5e19e26ecbe85c7c5afd45404d04ea5bcb1a673f6be346930b7e274a50b",
+   "identical_to_reference": true
+  },
+  "lib/python/adp/state_machine.py": {
+   "sha256": "5e677f0d6ac46b64b1c064a6c64484b8a1436b6fe7dbbf890fb20324a2e782a4",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/canonical.ts": {
+   "sha256": "1b7a5890f56ed4af13e5f080c37e4340513bbae2f15312f7705ac97cdeffa3b6",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/crypto.ts": {
+   "sha256": "3cb3e61ea767794567fd50b0e066edd5040956ae34a41d8f2220efd3c27c2f34",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/dealRecord.ts": {
+   "sha256": "45767a75805ffd63cd67826df6bc461a145f7d9230b56ebf4cefa008b1891093",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/errors.ts": {
+   "sha256": "a47b476b68cb00b728fbce3e22a070889e814acbff65eae2af0b8db92bc6bbe4",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/index.ts": {
+   "sha256": "7bad134f74d484d2cb6b3e34216fb52d9fd5cc67f1b143eb16d31e18f3bfa20b",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/keyResolver.ts": {
+   "sha256": "5b84c8b06ed60851e6d6ae73b2291851db8fa47528f0a39bf1bfb16b6ad347d1",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/objects.ts": {
+   "sha256": "b7a87969adaec7fc2799df459fcfe3ed2bba0a75d6696a3ce4aee1874a82a660",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/persistence.ts": {
+   "sha256": "485c73815ebc2d5a8d9ea86f204a3b8c166215a3b8e3d02eea8f32ec51051aea",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/settlement.ts": {
+   "sha256": "a6888ad6c34b531cf9ba8cb8ea5ffa34055932b062a10d83547051721b250d2c",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/stateMachine.ts": {
+   "sha256": "4528a4cf6452f4d3ff359c0b33d0aea7ca33df5c057d1121aaf6e3c519109e46",
+   "identical_to_reference": true
+  },
+  "lib/typescript/src/types.ts": {
+   "sha256": "6a78cff6338b8ac1abc1c6e05442a89aab89644c29efe241b69a9c9e085d40ce",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/canonical.d.ts": {
+   "sha256": "2692f4f887d8f42741726f44d4001242da32e1fc74f8283ebc88b01011c532d7",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/canonical.js": {
+   "sha256": "8d50f4fe5d20a9a4b159d6e3cd785ed0ffdec3e9854721a60f1330fb8435094d",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/crypto.d.ts": {
+   "sha256": "f273a3ae535a991e97638195ae39074dcb9cd535fab8f437d080566c8286288f",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/crypto.js": {
+   "sha256": "90d228161c3dd0d64ccb89514d612f7a453d85f1980e6ff2bf205dc3a87573bf",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/dealRecord.d.ts": {
+   "sha256": "58022bbc4ec97481d512f23305dd452834a06077aa53940ef5637b3b9fa08e9c",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/dealRecord.js": {
+   "sha256": "a43d6608d9c9f91a3dc65a085486455a43e910d3830362154220bf1cd883ce8c",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/errors.d.ts": {
+   "sha256": "441e20c3d49780a3d78f99c14f16a05dcfd5858ca1be8cdf869ca52bfc9c4563",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/errors.js": {
+   "sha256": "60b35eac284b775a344d5a1e79d9b4b503e0f97ad3d6c89bea96c3c5addfbd81",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/index.d.ts": {
+   "sha256": "7bad134f74d484d2cb6b3e34216fb52d9fd5cc67f1b143eb16d31e18f3bfa20b",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/index.js": {
+   "sha256": "1f189efb5601f8c5c6d402d5cf5961daa0388c01f52bf71f2b028269f0e77bbb",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/keyResolver.d.ts": {
+   "sha256": "70136ee4f26775e0dd9c81eda94d213c3d0b11d5a57b9f9e7068f2eb09cf4f65",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/keyResolver.js": {
+   "sha256": "d0be02b3e59712c98c5e90b112df1f82626918161f835048227341d53d3855f1",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/objects.d.ts": {
+   "sha256": "6c22e09b2b0fcd9b1ec262108a036292207e8b845eb88ca9896031926bdb3ffb",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/objects.js": {
+   "sha256": "5045cf082134688581b174b776644dc4581e61ab1282a794223168efe85daf6f",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/persistence.d.ts": {
+   "sha256": "2600a4a4dfd98d9719d451cbda2c637f0dedc2768bc71470b79e019b3fb182b9",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/persistence.js": {
+   "sha256": "26194410e4ce890f214070a0c73df81e6c3b23829bfae8c2a60256c1aaa6469b",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/settlement.d.ts": {
+   "sha256": "524fd2782146f90c88268e6aaf3580b98e091bd209d76e94d4aea71455310b6d",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/settlement.js": {
+   "sha256": "9887e2b10ee0ff900e33b915f358cdec308554171b1887ac15bca3eb96df78bf",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/stateMachine.d.ts": {
+   "sha256": "8dd8eef938c4a23d4a82e86c799b866b81623915807c617cd7aa8bf22705f25e",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/stateMachine.js": {
+   "sha256": "2eaf642f296db637964ee850185ea792e4677804eeda36740174b81615ae0bc0",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/types.d.ts": {
+   "sha256": "113625e2019c497ec922f971e92afc5eeec6b722658131a473fdaf6584472fd6",
+   "identical_to_reference": true
+  },
+  "lib/typescript/dist/src/types.js": {
+   "sha256": "fd6488e0aaead041fc5dc1c272c0e7f6eff4b5189f747fdb77516f9db40811cc",
+   "identical_to_reference": true
+  }
+ }
+}

@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include NOTICE
+recursive-include LICENSES *
+recursive-include tests *.py *.json
+global-exclude __pycache__ *.pyc

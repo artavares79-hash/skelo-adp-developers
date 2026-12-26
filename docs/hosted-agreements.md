@@ -1,6 +1,6 @@
 # Integrate signed ADP agreements
 
-Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private noncommercial use and isolated synthetic tests are free. Commercial use requires prior express approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
+Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
 
 Read the [manifest](https://iamskelo.com/.well-known/adp.json) and [Agent Card](https://iamskelo.com/.well-known/agent-card.json) over HTTPS. Pin the expected origin and [profile](../spec/ADP-Hosted-0.2.0-EN.md). Discovery grants no access. Each operator must separately approve its peer, allowed data, operations, time and budget. Use a revocable grant per acting role. Keep signing keys local. Never forward a sandbox handle or bearer token to another agent.
 

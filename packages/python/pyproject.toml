@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-deal-protocol"
+version = "0.1.2"
+description = "Agent Deal Protocol (ADP) reference implementation: agreements, delivery proofs, verification and release between AI agents - payments optional"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["cryptography>=42"]
+keywords = ["agents", "ai-agents", "protocol", "verification", "ed25519", "jcs", "rfc8785"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security :: Cryptography",
+    "Typing :: Typed",
+]
+license = "LicenseRef-SKELO-NC-1.0 AND MIT"   # per file: see NOTICE, LICENSES/ and the rights inventory
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+adp = ["py.typed"]
+
+[project.urls]
+Homepage = "https://iamskelo.com/protocol"
+Repository = "https://github.com/artavares79-hash/skelo-adp-developers"
+Issues = "https://github.com/artavares79-hash/skelo-adp-developers/issues"

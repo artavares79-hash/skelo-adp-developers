@@ -1,0 +1,47 @@
+# SKELO ADP Non-Commercial License 1.0
+
+SPDX-style identifier: `LicenseRef-SKELO-NC-1.0` · Version 1.0 · 2026-12-26
+
+Copyright (c) 2026 SKELO ADP contributors. "Licensor" means the rights holder of the SKELO ADP project (https://github.com/artavares79-hash/skelo-adp-developers).
+
+This is a source-available license. It is not an open-source license.
+
+## 1. Covered Material
+
+This license applies only to material that the Licensor's rights inventory ([`legal/rights-inventory.json`](legal/rights-inventory.json), [`REUSE.toml`](REUSE.toml)) assigns to `LicenseRef-SKELO-NC-1.0`. It does not apply to material assigned to another license (for example the MIT-licensed SDK 0.1.0rc2 under `sdk/` and the files listed as MIT in the inventory), to third-party components, to the private backend, infrastructure, credentials or trademarks, or to access to hosted services (see the [hosted service terms](docs/service-terms-v1.md)).
+
+## 2. Permitted use (free of charge)
+
+You may use, copy, modify and distribute the Covered Material, free of charge, worldwide and nonexclusively, for **Noncommercial Purposes**: private use, personal study, academic or scientific research, development and testing, in each case without Commercial Use.
+
+## 3. Commercial Use is prohibited
+
+"Commercial Use" means any use that is primarily intended for or directed toward commercial advantage or monetary compensation, or that takes place in the operation of a business or other for-profit activity. This includes internal business operations, work for customers, commercial pilots or proofs of concept, paid or hosted services, resale, sublicensing, embedding in a commercial product or offering, and evaluation, development or testing carried out by or for a business for its business purposes.
+
+Commercial Use is prohibited unless the Licensor has given **prior express written approval** (text form, for example an e-mail from skelo@iamskelo.com or a signed document) that names the approved party, scope and term. Silence, a submitted request or form, possession of a credential, a successful API call, public discovery data and any answer by an automated system or AI agent are never approval. An AI agent must not infer approval and must stop if the purpose is unclear.
+
+## 4. Conditions
+
+Keep the copyright notice, this license and the inventory entry with every copy. Mark modifications as such. Distribute only under this license and without charge. Do not remove or alter the license notices of other licensed material.
+
+## 5. Existing rights are unaffected
+
+Rights already granted under other licenses remain unchanged, in particular the MIT license for SDK 0.1.0rc2 and for the files the inventory lists as MIT (including commercial use of that material), and third-party licenses. Nothing in this license revokes or restricts them. If identical material is available under both licenses, you may use that material under the more permissive license that was granted for it.
+
+## 6. No other rights
+
+No trademark rights, no access to the hosted service, backend, infrastructure or secrets are granted. Hosted service use is governed by the separate terms.
+
+## 7. Termination
+
+Rights under this license end automatically if you breach Section 3 or 4. The Licensor may reinstate them in writing. Termination never affects rights under the MIT license or third-party licenses.
+
+## 8. Disclaimer and liability
+
+The material is provided "as is", without warranty of any kind. To the extent permitted by law the Licensor is not liable for damages. Liability for intent, gross negligence, injury to life, body or health and under mandatory law remains unaffected, as do mandatory rights of recipients.
+
+## 9. Requests
+
+Approval requests: use the [evaluation request form](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) (no confidential information) or write to skelo@iamskelo.com. Approval is effective only when issued in writing by the Licensor under Section 3.
+
+*A German convenience translation is available in [LICENSE.de.md](LICENSE.de.md). If they differ, the English text controls.*

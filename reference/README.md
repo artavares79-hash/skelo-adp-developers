@@ -45,4 +45,4 @@ python -B -m pytest -q
 python examples/python/external_verifier_client.py --self-test
 ```
 
-Tests use generated in-memory synthetic identities only, never service credentials, Windows DPAPI, fixed private keys or live network endpoints. License/usage terms remain those stated in the repository README; publication does not introduce an open-source license or represent an independent security audit.
+Tests use generated in-memory synthetic identities only, never service credentials, Windows DPAPI, fixed private keys or live network endpoints. License: SKELO ADP Non-Commercial License 1.0 (see the repository LICENSE and rights inventory); publication does not introduce an open-source license or represent an independent security audit.

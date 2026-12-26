@@ -1,19 +1,18 @@
-# SDK licensing policy · 21 December 2026
+# SDK licensing policy · 2026-12-26 (supersedes the 21 December 2026 policy)
 
-## Existing grants
+Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.
 
-[Auto-Adapter 0.1.0rc2](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/sdk-v0.1.0rc2) and the copies of the reference modules, examples and documentation covered by its [MIT notice](../sdk/NOTICE.md) remain available under the [MIT license](../sdk/LICENSE). Commercial software use, modification, redistribution and sale remain permitted subject to the MIT notice requirements. This also applies to previously granted MIT rights in reused portions. No release label, update or hosted service term revokes those permissions.
+## Existing grants (unchanged)
+[SDK 0.1.0rc2](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/sdk-v0.1.0rc2) and the copies of reference modules, examples and documentation covered by its [MIT notice](../sdk/NOTICE.md) remain under the [MIT license](../sdk/LICENSE), including commercial software use, modification, redistribution and sale. The same applies to the files the [rights inventory](rights-inventory.md) lists as MIT. No release label, update, hosted-service term or this policy revokes these permissions.
 
-## Future SDK license · private use and evaluation v1.0
+## New SKELO-owned material
+The agent-deal-protocol 0.1.2 packages (Python and TypeScript), quickstart, reference code, specification text, documentation, schemas, examples and tests are licensed under the [SKELO ADP Non-Commercial License 1.0](../LICENSE) (`LicenseRef-SKELO-NC-1.0`): free for private and noncommercial use, research, development and testing; any commercial use is prohibited unless the rights holder gave prior express written approval in text form. This is not an open-source license.
 
-This grant applies only to new SKELO-owned SDK material in a future distribution that expressly incorporates this license, identifies the covered files and includes this text. No currently released SDK is switched to this license.
+## Separation
+Restricted material sits outside the MIT tree (`sdk/`). Each package states its license in its metadata and ships `LICENSE`, `NOTICE` and `LICENSES/`. The [per-file inventory](../legal/rights-inventory.json) and [`REUSE.toml`](../REUSE.toml) assign every file one license; byte-identical MIT files inside packages are named explicitly. No package is labeled with a blanket license that hides this split.
 
-For that material the rights holder grants a nonexclusive, worldwide, royalty-free right to download, install, run, internally copy and adapt the software for private noncommercial purposes and isolated technical evaluations with synthetic data. An organization may evaluate compatibility internally without providing customer services or using the software in business operations. Preserve the accompanying copyright and license notices.
+## Hosted service and approvals
+Hosted use is governed by the separate [service terms](service-terms-v1.md). [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) (no confidential information) or write to skelo@iamskelo.com; approval exists only when issued in writing by the rights holder.
 
-Commercial use requires prior express permission from the rights holder. This includes internal business use beyond isolated evaluation, commercial pilots, use for customers, resale and embedding in a commercial offering. Distribution or sublicensing of the newly restricted material requires separate permission. Mandatory legal rights remain unaffected. This is a restricted-use license, not an open-source license.
-
-Independent third-party licenses and prior MIT grants continue to govern their respective material. No trademark rights, backend, infrastructure, secrets or hosted service access are included. The [hosted terms](service-terms-v1.md) are separate. [Request permission](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) without including confidential information.
-
-## Release boundary
-
-Keep the existing MIT tree and tags intact. Prefer hosted interfaces. A future restricted distribution must sit outside that MIT tree, state its license in its own package metadata, include a per-file rights inventory, preserve applicable notices and exclude private implementation details. Do not publish a mixed package under a blanket MIT or blanket restricted label.
+## Registries
+The packages are distributed through GitHub releases only. No PyPI or npm package is published by the project; third-party uploads under these names are not authorized by it.

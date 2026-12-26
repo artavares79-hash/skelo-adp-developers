@@ -1,5 +1,12 @@
 # Changelog
 
+## License policy 1.1 and agent-deal-protocol 0.1.2 packages — 2026-12-26
+
+- New license policy: private and noncommercial use, research, development and testing are free; any commercial use is prohibited unless the rights holder gave prior express written approval. New SKELO-owned material is licensed under the SKELO ADP Non-Commercial License 1.0 (`LicenseRef-SKELO-NC-1.0`, [LICENSE](LICENSE), [DE](LICENSE.de.md)). This is not an open-source license.
+- Rights already granted are unchanged: SDK 0.1.0rc2 (`sdk/`) and four byte-identical files remain MIT, including commercial use; third-party licenses are unaffected. Per-file [rights inventory](docs/rights-inventory.md), [`REUSE.toml`](REUSE.toml) and machine-readable [`legal/terms.json`](legal/terms.json) added.
+- Hosted service terms v1.1 (EN/DE) with the same rule; also served at https://iamskelo.com/adp/terms and as JSON at https://iamskelo.com/adp/terms.json and in the discovery manifest. Business evaluation, development or testing for business purposes counts as commercial use.
+- Packages `agent-deal-protocol` 0.1.2 (Python wheel/sdist, npm tarball) with quickstart added under `packages/` and `quickstart/`; distributed via GitHub release only, not PyPI or npm. `tools/license_consistency.py` checks license statements across repository, packages and live discovery.
+
 ## Hosted service 0.2.0 update: ADP v0.1.2 library, MCP schema corrections — 2026-12-26
 
 - The hosted sandbox and its verification now run on the v0.1.2 reference library (hardened build; strict evidence rules, spec §4.7). Verdict evidence now carries the hashes the agreed terms require. Specification text, signed wire versions and existing deals are unchanged. The core specification remains a draft.

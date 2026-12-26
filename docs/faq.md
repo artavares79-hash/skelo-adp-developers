@@ -18,7 +18,7 @@ For non-confidential use-case details, [open an evaluation request](https://gith
 
 ## Is ADP open source?
 
-The **protocol specification** v0.1.2 is published for reading and review. Licence terms for the text have not been decided yet; until they are published, no permission beyond reading is granted. The hosted backend and its internal security implementation are not published.
+The **protocol specification** v0.1.2 is published for reading and review. It is licensed under the SKELO ADP Non-Commercial License 1.0 (free for noncommercial use, research, development and testing; commercial use only with prior express written approval). The hosted backend and its internal security implementation are not published.
 
 ## Isn't this just another AI quality checker?
 
