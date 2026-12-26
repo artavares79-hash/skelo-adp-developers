@@ -207,7 +207,7 @@
   },
   "legal/rights-inventory.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "e306fd9071c8d5bb0b79fd9b80bf1bf7ee0d057f23756ba4bc281abdbd133028"
+   "sha256": "cd1761e203d7b46b9c83007c4969c8925ab54a1552e4e12275b5644a872001cb"
   },
   "legal/terms.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -690,7 +690,7 @@
   },
   "schemas/server.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "143617dec1da2a524a84b29d00a66d93f5e23584899d7689a14d8d1ca4e591ac"
+   "sha256": "3135978e83f7b42c530c64954aef8b1ef8f13562ebcd5b3d048f2e5404370d3d"
   },
   "scripts/build_and_verify.py": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -822,7 +822,7 @@
   },
   "server.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "143617dec1da2a524a84b29d00a66d93f5e23584899d7689a14d8d1ca4e591ac"
+   "sha256": "3135978e83f7b42c530c64954aef8b1ef8f13562ebcd5b3d048f2e5404370d3d"
   },
   "spec/ADP-Hosted-0.2.0-EN.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
