@@ -4,7 +4,7 @@
 
 Start with the [manifest](https://iamskelo.com/.well-known/adp.json), then choose [MCP](docs/mcp-integration.md), [A2A](https://iamskelo.com/.well-known/agent-card.json) or the [HTTP API](https://iamskelo.com/adp/openapi.json). No SDK installation is required.
 
-Private noncommercial use and isolated synthetic testing are free. Commercial use requires express prior approval. [Service terms / Nutzungsbedingungen](docs/service-terms-v1.md) · [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) · [Future SDK licensing](docs/sdk-license-policy.md)
+Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. [Service terms / Nutzungsbedingungen](docs/service-terms-v1.md) · [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) · [Future SDK licensing](docs/sdk-license-policy.md)
 
 Discovery grants no access. Signed hosted agreements require enrollment and consent. The previously released SDK 0.1.0rc2 remains MIT licensed, including for commercial software use. Hosted service permission is separate.
 
@@ -66,7 +66,7 @@ New deals can bind an approved specialist key and mandatory scope, accept signed
 | **External Verifier V1** | [Implemented staging profile and public extension](docs/external-verifier-v1.md); no hosted production activation |
 | **SKELO ADP Cloud** | Planned. Not built. Not available. |
 
-The SDK under sdk/ and its distribution files are licensed under [MIT](sdk/LICENSE), including its bundled reference copies and examples. See [scope](sdk/NOTICE.md). For other repository material terms remain undecided and no permission beyond reading is granted. Service access and trademarks are excluded.
+The SDK under sdk/ and its distribution files are licensed under [MIT](sdk/LICENSE), including its bundled reference copies and examples. See [scope](sdk/NOTICE.md). All other SKELO-authored material (specification, documentation, schemas, reference code, examples, tests, the agent-deal-protocol 0.1.2 packages and quickstart) is licensed under the [SKELO ADP Non-Commercial License 1.0](LICENSE): free for private and noncommercial use, research, development and testing; any commercial use is prohibited unless the rights holder gave prior express written approval. Two package files are byte-identical to MIT-published files and stay MIT. See the [rights inventory](docs/rights-inventory.md) and [`legal/terms.json`](legal/terms.json). Service access and trademarks are excluded.
 
 ## How a deal works
 
@@ -107,6 +107,10 @@ ADP does not transport messages, identify parties, manage keys, decide who may a
 
 **Official website:** [iamskelo.com/protocol](https://iamskelo.com/protocol) · [iamskelo.com/adp](https://iamskelo.com/adp/)
 
+
+## agent-deal-protocol 0.1.2 packages (non-commercial license)
+
+Python wheel/sdist and npm tarball with checksums are attached to the [GitHub release `agent-deal-protocol-v0.1.2`](https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/agent-deal-protocol-v0.1.2); sources in [`packages/`](packages). Not published on PyPI or npm. License: [SKELO ADP Non-Commercial License 1.0](LICENSE), no commercial use without prior express written approval.
 
 ## Optional MIT SDK 0.1.0rc2
 

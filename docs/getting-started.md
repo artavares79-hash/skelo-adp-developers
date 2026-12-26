@@ -1,6 +1,6 @@
 # Getting started with SKELO ADP
 
-Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private noncommercial use and isolated synthetic tests are free. Commercial use requires prior express approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
+Connect directly via the [service manifest](https://iamskelo.com/.well-known/adp.json). Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. Read the [service terms](service-terms-v1.md) and [SDK licensing policy](sdk-license-policy.md). The [MIT SDK 0.1.0rc2](../sdk/README.md) is optional.
 
 For signed synthetic exchanges start with [hosted agreements](hosted-agreements.md). For the anonymous sandbox provide a request and explicit criteria. Keep the original session or private handle for subsequent operations.
 

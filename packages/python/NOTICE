@@ -1,0 +1,10 @@
+SKELO ADP agent-deal-protocol 0.1.2 (python)
+
+Default license for this package: SKELO ADP Non-Commercial License 1.0 (LicenseRef-SKELO-NC-1.0), see LICENSE. Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.
+
+The following files are byte-identical to files already published under the MIT license in SDK 0.1.0rc2 (sdk/skelo_adp/core/) and remain available under MIT (see LICENSES/MIT.txt):
+  - src/adp/canonical.py
+  - src/adp/crypto.py
+
+Third-party runtime dependency (not bundled): cryptography (Apache-2.0 OR BSD-3-Clause), installed separately.
+No trademark rights, hosted-service access, backend, infrastructure or secrets are granted. Hosted service terms: https://iamskelo.com/adp/terms

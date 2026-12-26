@@ -1,0 +1,40 @@
+version = 1
+SPDX-PackageName = "skelo-adp-developers"
+SPDX-PackageSupplier = "SKELO ADP contributors"
+
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "LicenseRef-SKELO-NC-1.0"
+
+[[annotations]]
+path = "sdk/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "packages/python/src/adp/canonical.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "packages/python/src/adp/crypto.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "quickstart/lib/python/adp/canonical.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "quickstart/lib/python/adp/crypto.py"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 SKELO ADP contributors"
+SPDX-License-Identifier = "MIT"
+

@@ -1,0 +1,56 @@
+{
+  "name": "agent-deal-protocol",
+  "version": "0.1.2",
+  "description": "Agent Deal Protocol (ADP) reference implementation for Node.js/TypeScript: agreements, delivery proofs, verification and release between AI agents - payments optional",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agents",
+    "ai-agents",
+    "protocol",
+    "verification",
+    "ed25519",
+    "jcs",
+    "rfc8785"
+  ],
+  "license": "SEE LICENSE IN LICENSE",
+  "private": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^20.14.9"
+  },
+  "homepage": "https://iamskelo.com/protocol",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/artavares79-hash/skelo-adp-developers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/artavares79-hash/skelo-adp-developers/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

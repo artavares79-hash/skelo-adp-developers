@@ -1,0 +1,3 @@
+SKELO ADP quickstart 0.1.2: SKELO ADP Non-Commercial License 1.0 (LicenseRef-SKELO-NC-1.0), see LICENSE.
+lib/python/adp/canonical.py and lib/python/adp/crypto.py are byte-identical to files published under the MIT license in SDK 0.1.0rc2 and remain available under MIT.
+Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.

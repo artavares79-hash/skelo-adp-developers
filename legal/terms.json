@@ -1,0 +1,71 @@
+{
+ "schema": "adp.terms/1",
+ "version": "1.1",
+ "date": "2026-12-26",
+ "supersedes": "1.0",
+ "humanReadable": {
+  "hostedService": "https://iamskelo.com/adp/terms",
+  "hostedServiceSource": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/docs/service-terms-v1.md",
+  "nonCommercialLicense": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/LICENSE",
+  "rightsInventory": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/legal/rights-inventory.json"
+ },
+ "summary": {
+  "en": "Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.",
+  "de": "Private und nichtkommerzielle Nutzung, Forschung, Entwicklung und Tests sind kostenlos. Jede gewerbliche Nutzung ist verboten, sofern der Rechteinhaber nicht vorab ausdrücklich schriftlich zugestimmt hat."
+ },
+ "hostedService": {
+  "freeUses": [
+   "private-noncommercial",
+   "research",
+   "development",
+   "testing-synthetic-data"
+  ],
+  "commercialUse": "prohibited-unless-prior-express-written-approval",
+  "approvalForm": "text-form issued by the rights holder naming party, scope and term",
+  "approvalContact": "skelo@iamskelo.com",
+  "approvalRequest": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
+  "businessTesting": "commercial-use",
+  "discoveryGrantsAccess": false,
+  "credentialsImplyCommercialApproval": false,
+  "automaticAcceptance": false,
+  "agentMayInferApproval": false,
+  "unknownPurpose": "stop-and-clarify"
+ },
+ "licenses": {
+  "MIT": {
+   "spdx": "MIT",
+   "scope": [
+    "sdk/ (SDK 0.1.0rc2, tag sdk-v0.1.0rc2)",
+    "files marked MIT in the rights inventory"
+   ],
+   "commercialUseAllowed": true,
+   "revocable": false
+  },
+  "LicenseRef-SKELO-NC-1.0": {
+   "name": "SKELO ADP Non-Commercial License 1.0",
+   "text": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/LICENSE",
+   "scope": "all other SKELO-authored specification text, documentation, schemas, reference code, examples, tests and the agent-deal-protocol 0.1.2 packages",
+   "freeUses": [
+    "private",
+    "research",
+    "development",
+    "testing"
+   ],
+   "commercialUseAllowed": "only-with-prior-express-written-approval"
+  },
+  "proprietary": {
+   "scope": [
+    "hosted backend",
+    "infrastructure",
+    "credentials",
+    "trademarks"
+   ],
+   "licensed": false
+  }
+ },
+ "stopRules": [
+  "authority missing, expired or out of scope",
+  "purpose mixed or unclear",
+  "approval not issued in writing by the rights holder"
+ ]
+}
