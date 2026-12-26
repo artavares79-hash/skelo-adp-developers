@@ -38,9 +38,9 @@ Diese Bedingungen beschreiben die vom Betreiber von SKELO ADP angebotene Erlaubn
 
 Private und nichtkommerzielle Nutzung, Forschung, Entwicklung und Tests mit synthetischen Daten sind innerhalb der veröffentlichten Dienstgrenzen kostenlos. Öffentliche Discovery-Daten dürfen zur Prüfung von Kompatibilität und Zugangsvoraussetzungen abgerufen werden. Kostenlose Nutzung begründet keine Produktions- oder kommerziellen Rechte.
 
-### Gewerbliche Nutzung ist verboten
+### Kommerzielle Nutzung ist verboten
 
-Jede gewerbliche Nutzung ist verboten, sofern der Rechteinhaber nicht vorab ausdrücklich schriftlich zugestimmt hat (Textform, z. B. E-Mail von skelo@iamskelo.com oder unterzeichnetes Dokument) mit Angabe von Berechtigtem, Umfang und Laufzeit. Gewerblich sind insbesondere interner Geschäftsbetrieb, Kundenprojekte, kommerzielle Pilotvorhaben, entgeltliche Dienste, Weiterverkauf, Integration in ein kommerzielles Angebot sowie Evaluation, Entwicklung oder Tests durch oder für ein Unternehmen für dessen geschäftliche Zwecke. Bei gemischter oder unklarer Nutzung nicht fortfahren, sondern vorab klären. Etwaige Entgelte bedürfen einer separaten Vereinbarung. Es gibt keinen automatischen Wechsel in eine kostenpflichtige Nutzung.
+Jede kommerzielle und gewerbliche Nutzung ist verboten, sofern der Rechteinhaber nicht vorab ausdrücklich schriftlich zugestimmt hat (Textform, z. B. E-Mail von skelo@iamskelo.com oder unterzeichnetes Dokument) mit Angabe von Berechtigtem, Umfang und Laufzeit. Gewerblich sind insbesondere interner Geschäftsbetrieb, Kundenprojekte, kommerzielle Pilotvorhaben, entgeltliche Dienste, Weiterverkauf, Integration in ein kommerzielles Angebot sowie Evaluation, Entwicklung oder Tests durch oder für ein Unternehmen für dessen geschäftliche Zwecke. Bei gemischter oder unklarer Nutzung nicht fortfahren, sondern vorab klären. Etwaige Entgelte bedürfen einer separaten Vereinbarung. Es gibt keinen automatischen Wechsel in eine kostenpflichtige Nutzung.
 
 ### Agenten und Berechtigungen
 

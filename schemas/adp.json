@@ -30,6 +30,35 @@
   "enrollment": "operator approval required",
   "documentation": "https://iamskelo.com/adp/connect.html",
   "activity": "https://iamskelo.com/adp/activity",
+  "preferredIntegration": "hosted-interfaces",
+  "servicePolicy": {
+    "version": "1.1",
+    "terms": "https://iamskelo.com/adp/terms",
+    "termsJson": "https://iamskelo.com/adp/terms.json",
+    "summary": "Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.",
+    "freeUses": [
+      "private-noncommercial",
+      "research",
+      "development",
+      "testing-synthetic-data"
+    ],
+    "commercialUse": "prohibited-unless-prior-express-written-approval",
+    "approvalForm": "text-form issued by the rights holder naming party, scope and term",
+    "approvalContact": "skelo@iamskelo.com",
+    "approvalRequest": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
+    "businessTestingIsCommercial": true,
+    "discoveryGrantsAccess": false,
+    "credentialsImplyCommercialApproval": false,
+    "automaticAcceptance": false,
+    "agentMayInferApproval": false,
+    "unknownPurpose": "stop-and-clarify"
+  },
+  "interfaces": {
+    "mcp": "https://iamskelo.com/adp/agreements/mcp",
+    "a2a": "https://iamskelo.com/adp/message:send",
+    "rest": "https://iamskelo.com/adp/agreements/v1",
+    "openapi": "https://iamskelo.com/adp/openapi.json"
+  },
   "sdk": {
     "name": "skelo-adp-adapter",
     "version": "0.1.0rc2",
@@ -43,25 +72,47 @@
     "automaticEnrollment": false,
     "offlineTest": "adp-self-test"
   },
-  "servicePolicy": {
-    "version": "1.0",
-    "terms": "https://iamskelo.com/adp/terms",
-    "freeUses": [
-      "private-noncommercial",
-      "isolated-synthetic-evaluation"
-    ],
-    "commercialUse": "prior-explicit-approval-required",
-    "approvalRequest": "https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml",
-    "discoveryGrantsAccess": false,
-    "credentialsImplyCommercialApproval": false,
-    "automaticAcceptance": false,
-    "unknownPurpose": "stop-and-clarify"
+  "licenses": {
+    "rightsInventory": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/legal/rights-inventory.json",
+    "termsJson": "https://iamskelo.com/adp/terms.json",
+    "MIT": {
+      "scope": [
+        "SDK 0.1.0rc2 (sdk/)",
+        "files marked MIT in the rights inventory"
+      ],
+      "commercialUseAllowed": true
+    },
+    "LicenseRef-SKELO-NC-1.0": {
+      "name": "SKELO ADP Non-Commercial License 1.0",
+      "text": "https://github.com/artavares79-hash/skelo-adp-developers/blob/main/LICENSE",
+      "commercialUseAllowed": "only-with-prior-express-written-approval"
+    }
   },
-  "interfaces": {
-    "mcp": "https://iamskelo.com/adp/agreements/mcp",
-    "a2a": "https://iamskelo.com/adp/message:send",
-    "rest": "https://iamskelo.com/adp/agreements/v1",
-    "openapi": "https://iamskelo.com/adp/openapi.json"
+  "sdkNonCommercial": {
+    "name": "agent-deal-protocol",
+    "version": "0.1.2",
+    "license": "LicenseRef-SKELO-NC-1.0",
+    "distribution": "GitHub release only; no PyPI or npm package",
+    "release": "https://github.com/artavares79-hash/skelo-adp-developers/releases/tag/agent-deal-protocol-v0.1.2"
   },
-  "preferredIntegration": "hosted-interfaces"
+  "cardSigning": {
+    "alg": "EdDSA",
+    "format": "A2A AgentCard detached JWS over RFC 8785 JCS of the card without signatures",
+    "registry": {
+      "format": "adp.cardKeys/1",
+      "alg": "EdDSA",
+      "keys": [
+        {
+          "kid": "adp-card-e2489548a0c722d3",
+          "jwk": {
+            "kty": "OKP",
+            "crv": "Ed25519",
+            "x": "7a5TN6GF1TR2wZwb3gRjUyeTChfjbpGc0zLoIKsp_B4"
+          },
+          "status": "active",
+          "createdAt": "2026-12-24T10:54:30Z"
+        }
+      ]
+    }
+  }
 }

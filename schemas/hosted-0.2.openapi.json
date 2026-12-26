@@ -4,7 +4,7 @@
     "title": "SKELO ADP ordered items",
     "version": "0.2.0",
     "termsOfService": "https://iamskelo.com/adp/terms",
-    "description": "Synthetic sorting only. Private noncommercial use and isolated tests are free. Commercial use requires express prior approval. Enrollment and consent required."
+    "description": "Synthetic sorting only. Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. Enrollment and consent required."
   },
   "servers": [
     {

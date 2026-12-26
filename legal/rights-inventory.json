@@ -107,7 +107,7 @@
   },
   "CHANGELOG.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "30d273927b94541a7c41807a8d3b16f4c838429b743bc8ac8faaf7727567ca0b"
+   "sha256": "4eb3932d1078395d3a7b852459f4df13dd1a460418b7e275d2d15de20369f7b2"
   },
   "checksums/SHA256SUMS-0.1.2.txt": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -175,7 +175,7 @@
   },
   "docs/service-terms-v1.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "37e6f6c2a95a7f842d418bbf712b43dd12cc07f8f1e35ffdd7c6d3a46d52f2a7"
+   "sha256": "bdfc4c298219f823d438cf2dce2d5fd05572d516d932814d912d3d0feccf07f5"
   },
   "docs/status-and-roadmap.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -207,7 +207,7 @@
   },
   "legal/rights-inventory.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "897768a6f104edc96023f84cc73e69eb83debdcc5c5e7b8e35d6e1e95a58270b"
+   "sha256": "3eaeaf732ed0b3652cb7685a03e3e0c24361842f7a128900fb0a22c687f8c88a"
   },
   "legal/terms.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -666,11 +666,11 @@
   },
   "schemas/adp.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "fe8ef903a390ed923f1fbd22f350b4f83da06ddd06c50fefa2d43c67f0e5dfe4"
+   "sha256": "7aaff81fead021ea5cc88790275a958b98a9fdc2ef3321985032af910cc4938a"
   },
   "schemas/agent-card.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "fc43732e11a6e2887cae6212cc39d4be0de71bb5f3fe266057f217e2df17f047"
+   "sha256": "ec4cd8169d0f106173825edb02e2e2f280864590c2035da019f05a9ae8859568"
   },
   "schemas/external-verifier-v1-mcp.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -686,7 +686,7 @@
   },
   "schemas/hosted-0.2.openapi.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "ea9b1976e7c708fb1e48e5b346c4748e0ff91e15c2e4079a4dab587aeca27e42"
+   "sha256": "d2004315f683d1df284ad4395f3066ebf1992e435282720ae3fafb49a2cc1766"
   },
   "schemas/server.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
