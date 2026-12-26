@@ -1,5 +1,10 @@
 # Changelog
 
+## Discovery update — 2026-12-26 (2)
+
+- MCP Registry: renamed to `com.iamskelo/agent-deal-protocol` 0.2.1 (same remote endpoint); the earlier `com.iamskelo/adp` entries are marked deprecated (no duplicate active entry).
+- Public `llms.txt`, `robots.txt` (keeps API/credentialed paths disallowed) and a sitemap that adds the ADP pages; canonical URL, description and JSON-LD on the connect page.
+
 ## Discovery metadata — 2026-12-26
 
 - Published in the official MCP Registry as `com.iamskelo/adp` 0.2.0 (domain-verified via `/.well-known/mcp-registry-auth`; remote `https://iamskelo.com/adp/mcp-public`). `server.json` added. Repository description, homepage and topics updated. No listing grants access or commercial permission.
