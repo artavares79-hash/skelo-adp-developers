@@ -49,6 +49,7 @@ The published tool schema is the contract; the server applies the same rules and
 
 * `criteria.requiredItemCount`: integer 1 to 20. `minSourceCount`: integer 1 to 10, only together with `sourcesRequired: true`; to ask for no sources, omit it.
 * `delivery` accepts only `items`, `sections`, `sources`, `claims`. Do **not** send `language`; the language comes from the deal's `criteria.outputLanguage` (not machine-verifiable, so such a deal ends `NOT ELIGIBLE`, independent review required). `provider_name` is informational and neither evaluated nor stored.
+* The frozen criteria always show `outputLanguage` (default `en`) even if you did not send it. Only an explicitly sent `outputLanguage` marks the deal as needing independent language review (`NOT ELIGIBLE`).
 * Strings must be non-empty and have no leading or trailing whitespace.
 * Rejections return `code` plus `problems` (field, rule) and a `validExample`: `INVALID_CRITERIA`, `INVALID_DELIVERY`, `INVALID_ARGUMENT`, `ACCEPTANCE_HASH_MISMATCH`, `POLICY_HASH_REQUIRED`, `POLICY_HASH_MISMATCH`, `CONSENT_CLOSED`. A rejected delivery does not lock the deal. Public limits apply per source (rejected calls count).
 * A verification result of `PASS` / `ELIGIBLE` is a structural check result with `automaticRelease: false`; it is not proof of fulfilment or a payment.

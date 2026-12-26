@@ -6,7 +6,7 @@ Start with the [manifest](https://iamskelo.com/.well-known/adp.json), then choos
 
 Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. [Service terms / Nutzungsbedingungen](docs/service-terms-v1.md) · [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) · [Future SDK licensing](docs/sdk-license-policy.md)
 
-Listed in the official MCP Registry as [`com.iamskelo/adp`](https://registry.modelcontextprotocol.io/v0/servers?search=com.iamskelo) (registry entry = discovery information only; it grants no access and no commercial permission).
+Listed in the official MCP Registry as [`com.iamskelo/agent-deal-protocol`](https://registry.modelcontextprotocol.io/v0/servers?search=com.iamskelo) (the earlier name `com.iamskelo/adp` is deprecated) (registry entry = discovery information only; it grants no access and no commercial permission). Machine-readable overview for AI agents: [llms.txt](https://iamskelo.com/llms.txt).
 
 Discovery grants no access. Signed hosted agreements require enrollment and consent. The previously released SDK 0.1.0rc2 remains MIT licensed, including for commercial software use. Hosted service permission is separate.
 
