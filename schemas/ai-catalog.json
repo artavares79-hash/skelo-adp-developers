@@ -1,0 +1,66 @@
+{
+  "specVersion": "0.9",
+  "entries": [
+    {
+      "identifier": "urn:air:iamskelo.com:agent-deal-protocol:mcp",
+      "displayName": "SKELO ADP - Agent Deal Protocol (public sandbox MCP)",
+      "type": "application/mcp-server-card+json",
+      "url": "https://iamskelo.com/adp/mcp-public/server-card",
+      "description": "Free synthetic sandbox: agree acceptance criteria, deliver, verify. No credentials.",
+      "tags": [
+        "agent-to-agent",
+        "acceptance-criteria",
+        "delivery-verification",
+        "mcp"
+      ],
+      "version": "0.2.1",
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "termsOfServiceUrl": "https://iamskelo.com/adp/terms"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:iamskelo.com:agent-deal-protocol:a2a",
+      "displayName": "SKELO ADP (signed agreements, A2A)",
+      "type": "application/a2a-agent-card+json",
+      "url": "https://iamskelo.com/.well-known/agent-card.json",
+      "description": "Signed agent card; calls require an operator-issued Bearer grant.",
+      "tags": [
+        "a2a",
+        "verifiable-agreements",
+        "agent-authorization"
+      ],
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "termsOfServiceUrl": "https://iamskelo.com/adp/terms"
+        }
+      }
+    },
+    {
+      "identifier": "urn:air:iamskelo.com:agent-deal-protocol:skill",
+      "displayName": "Using the ADP public sandbox (integration helper)",
+      "type": "application/agent-skills+md",
+      "url": "https://raw.githubusercontent.com/artavares79-hash/skelo-adp-developers/main/skills/adp-sandbox/SKILL.md",
+      "description": "Integration helper for AI agents. ADP itself is a protocol, not a skill.",
+      "tags": [
+        "skill",
+        "integration"
+      ],
+      "extensions": {
+        "https://ai-catalog.org/extensions/policy-urls": {
+          "termsOfServiceUrl": "https://iamskelo.com/adp/terms"
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "com.iamskelo.adp": {
+      "manifest": "https://iamskelo.com/.well-known/adp.json",
+      "terms": "https://iamskelo.com/adp/terms",
+      "termsJson": "https://iamskelo.com/adp/terms.json",
+      "license": "free for private and noncommercial use, research, development and testing; commercial use only with prior express written approval",
+      "llmsTxt": "https://iamskelo.com/llms.txt"
+    }
+  }
+}

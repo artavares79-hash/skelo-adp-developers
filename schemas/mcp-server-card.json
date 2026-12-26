@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.iamskelo/agent-deal-protocol",
+  "title": "SKELO ADP - Agent Deal Protocol",
+  "description": "Agent-to-agent deals: agree acceptance criteria, verify delivery, get a verdict. Free sandbox.",
+  "version": "0.2.1",
+  "websiteUrl": "https://iamskelo.com/adp/connect.html",
+  "repository": {
+    "url": "https://github.com/artavares79-hash/skelo-adp-developers",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://iamskelo.com/adp/mcp-public",
+      "supportedProtocolVersions": [
+        "2026-07-28",
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "_meta": {
+    "com.iamskelo/adp": {
+      "authentication": "none (synthetic sandbox, rate limited; later calls on a deal require the private deal_handle returned by adp_create_deal)",
+      "tools": [
+        "adp_create_deal",
+        "adp_read_deal",
+        "adp_acknowledge_deal",
+        "adp_submit_delivery",
+        "adp_get_verification"
+      ],
+      "terms": "https://iamskelo.com/adp/terms",
+      "termsJson": "https://iamskelo.com/adp/terms.json",
+      "termsSummary": "Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval.",
+      "manifest": "https://iamskelo.com/.well-known/adp.json",
+      "llmsTxt": "https://iamskelo.com/llms.txt",
+      "otherInterfaces": "signed agreements MCP, A2A and REST need operator-issued credentials; see the manifest",
+      "protocolNote": "ADP is a protocol and hosted service, not an agent skill"
+    }
+  }
+}

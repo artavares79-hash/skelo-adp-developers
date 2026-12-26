@@ -1,5 +1,11 @@
 # Changelog
 
+## Discovery cards and skill - 2026-12-27
+
+- MCP Server Card (SEP-2127, schema-valid) at `https://iamskelo.com/adp/mcp-public/server-card` and AI Catalog (spec 0.9 release candidate) at `https://iamskelo.com/.well-known/ai-catalog.json`, linked from `/.well-known/adp.json` and `llms.txt`. Terms are carried via the catalog Policy URLs extension.
+- `skills/adp-sandbox/SKILL.md`: integration helper for agents (ADP itself is a protocol, not a skill). `tools/discovery_check.py` checks all discovery documents against each other and the official schema.
+- IndexNow key published for URL submissions. No license or access change.
+
 ## Discovery update — 2026-12-26 (2)
 
 - MCP Registry: renamed to `com.iamskelo/agent-deal-protocol` 0.2.1 (same remote endpoint); the earlier `com.iamskelo/adp` entries are marked deprecated (no duplicate active entry).
