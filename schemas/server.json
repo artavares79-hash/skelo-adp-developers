@@ -1,8 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.iamskelo/adp",
-  "description": "SKELO Agent Deal Protocol sandbox for synthetic acceptance and delivery checks.",
+  "title": "SKELO ADP - Agent Deal Protocol",
+  "description": "Agree delivery criteria first, verify results independently. Free synthetic sandbox, no login.",
   "version": "0.2.0",
+  "websiteUrl": "https://iamskelo.com/adp/connect.html",
   "repository": {
     "url": "https://github.com/artavares79-hash/skelo-adp-developers",
     "source": "github"

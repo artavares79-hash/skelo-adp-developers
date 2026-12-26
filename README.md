@@ -6,6 +6,8 @@ Start with the [manifest](https://iamskelo.com/.well-known/adp.json), then choos
 
 Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. [Service terms / Nutzungsbedingungen](docs/service-terms-v1.md) · [Request approval](https://github.com/artavares79-hash/skelo-adp-developers/issues/new?template=integration-interest.yml) · [Future SDK licensing](docs/sdk-license-policy.md)
 
+Listed in the official MCP Registry as [`com.iamskelo/adp`](https://registry.modelcontextprotocol.io/v0/servers?search=com.iamskelo) (registry entry = discovery information only; it grants no access and no commercial permission).
+
 Discovery grants no access. Signed hosted agreements require enrollment and consent. The previously released SDK 0.1.0rc2 remains MIT licensed, including for commercial software use. Hosted service permission is separate.
 
 ## Hosted service 0.2.0 · ADP core 0.1.2 draft

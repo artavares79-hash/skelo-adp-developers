@@ -107,7 +107,7 @@
   },
   "CHANGELOG.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "4eb3932d1078395d3a7b852459f4df13dd1a460418b7e275d2d15de20369f7b2"
+   "sha256": "27f8fb5c6a16ac3487f91ba2dda7ce2cb6b6806cac0bef8af9d2196ce6b0f5b1"
   },
   "checksums/SHA256SUMS-0.1.2.txt": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -207,7 +207,7 @@
   },
   "legal/rights-inventory.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "3eaeaf732ed0b3652cb7685a03e3e0c24361842f7a128900fb0a22c687f8c88a"
+   "sha256": "e306fd9071c8d5bb0b79fd9b80bf1bf7ee0d057f23756ba4bc281abdbd133028"
   },
   "legal/terms.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -591,7 +591,7 @@
   },
   "README.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "6b46f45dfcda140ca261044fbf0934f4933ef1a768ca7feb3494236813475354"
+   "sha256": "fbccebc4c949151eba5f9d3c9f076ba67018eec93e7742246342c50af696bcec"
   },
   "reference/adp/__init__.py": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -690,7 +690,7 @@
   },
   "schemas/server.json": {
    "license": "LicenseRef-SKELO-NC-1.0",
-   "sha256": "e17f9fe881eb099c20125e7b694658d87838fa7c6e56cc555221a2dc4217f6a5"
+   "sha256": "143617dec1da2a524a84b29d00a66d93f5e23584899d7689a14d8d1ca4e591ac"
   },
   "scripts/build_and_verify.py": {
    "license": "LicenseRef-SKELO-NC-1.0",
@@ -819,6 +819,10 @@
   "SECURITY.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
    "sha256": "1c62977d933ec02994072d3086268a8b8cc3711a33cc3e96d9e9d3a5391e7272"
+  },
+  "server.json": {
+   "license": "LicenseRef-SKELO-NC-1.0",
+   "sha256": "143617dec1da2a524a84b29d00a66d93f5e23584899d7689a14d8d1ca4e591ac"
   },
   "spec/ADP-Hosted-0.2.0-EN.md": {
    "license": "LicenseRef-SKELO-NC-1.0",
