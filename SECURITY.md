@@ -4,7 +4,7 @@
 
 Do **not** open a public issue for a suspected vulnerability.
 
-Use GitHub **private vulnerability reporting** for this repository (*Security → Report a vulnerability*). Please include: affected component and version, impact, minimal reproduction, and whether you intend to disclose publicly.
+Use GitHub **private vulnerability reporting** for this repository (*Security → Report a vulnerability*), or e-mail **skelo@iamskelo.com** (subject "ADP security"; also listed in `https://iamskelo.com/.well-known/security.txt`). Please include: affected component and version, impact, minimal reproduction, and whether you intend to disclose publicly.
 
 This is a small project: there is no SLA and no bounty. Reports are handled on a best-effort basis.
 

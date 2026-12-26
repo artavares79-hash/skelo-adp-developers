@@ -1,5 +1,13 @@
 # Changelog
 
+## Hosted service 0.2.0 update: ADP v0.1.2 library, MCP schema corrections — 2026-12-26
+
+- The hosted sandbox and its verification now run on the v0.1.2 reference library (hardened build; strict evidence rules, spec §4.7). Verdict evidence now carries the hashes the agreed terms require. Specification text, signed wire versions and existing deals are unchanged. The core specification remains a draft.
+- The five public MCP tools now publish a schema that matches the server validation: exact field names, bounds (`minItems`/`maxItems`/`maxLength`), `additionalProperties: false`, trimmed non-empty strings, and the rule that `minSourceCount` (1 to 10) is only allowed together with `sourcesRequired: true`.
+- Rejected calls are machine-readable: `adp_create_deal` returns `INVALID_CRITERIA`, `adp_submit_delivery` returns `INVALID_DELIVERY`, each with a `problems` list (field and rule) and a `validExample`; `adp_acknowledge_deal` errors carry a code (`ACCEPTANCE_HASH_MISMATCH`, `POLICY_HASH_REQUIRED`, `POLICY_HASH_MISMATCH`, `CONSENT_CLOSED`); a missing or malformed `deal_id` returns `INVALID_ARGUMENT`. No validation rule was relaxed; unknown fields are still rejected, not silently dropped.
+- A delivery contains only `items`, `sections`, `sources`, `claims`. Its language is taken from the deal's `criteria.outputLanguage` and must not be sent. A deal with `outputLanguage` ends `PASS_WITH_UNVERIFIABLE_CLAIMS` / `NOT ELIGIBLE` because language is not machine-verifiable.
+- No SDK is released with this update and no licence changed.
+
 ## Hosted use policy 1.0 — 2026-12-21
 
 Prioritize hosted interfaces and publish service terms and machine-readable access information. Existing MIT grants remain unchanged. Future restricted SDK material must be explicitly identified. No SDK release or relicensing of existing code.
