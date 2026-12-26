@@ -1,6 +1,6 @@
 {
   "name": "SKELO ADP",
-  "description": "Synthetic sorting only. Private noncommercial use and isolated tests are free. Commercial use requires express prior approval. Enrollment and consent required.",
+  "description": "Synthetic sorting only. Private and noncommercial use, research, development and testing are free. Any commercial use is prohibited unless the rights holder has given prior express written approval. Enrollment and consent required.",
   "version": "0.2.0",
   "supportedInterfaces": [
     {
@@ -17,8 +17,10 @@
         "description": "Explicit signed opt-in",
         "params": {
           "terms": "https://iamskelo.com/adp/terms",
-          "policyVersion": "1.0",
-          "commercialApprovalRequired": true
+          "termsJson": "https://iamskelo.com/adp/terms.json",
+          "policyVersion": "1.1",
+          "commercialApprovalRequired": true,
+          "commercialUse": "prohibited-unless-prior-express-written-approval"
         }
       }
     ]
@@ -56,5 +58,14 @@
       ]
     }
   ],
-  "documentationUrl": "https://iamskelo.com/adp/connect.html"
+  "documentationUrl": "https://iamskelo.com/adp/connect.html",
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFkcC1jYXJkLWUyNDg5NTQ4YTBjNzIyZDMiLCJ0eXAiOiJKT1NFIn0",
+      "signature": "t2HQR0EdarpxLUqrK0CMqWwC5fGSDkKSNpJEcCFaCoF8LjnhteEpFt7PtuyAMa25E_SgtPfu7_6uJUOnXTXbBQ",
+      "header": {
+        "kid": "adp-card-e2489548a0c722d3"
+      }
+    }
+  ]
 }
