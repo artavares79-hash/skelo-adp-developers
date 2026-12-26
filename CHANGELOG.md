@@ -1,5 +1,9 @@
 # Changelog
 
+## Discovery metadata — 2026-12-26
+
+- Published in the official MCP Registry as `com.iamskelo/adp` 0.2.0 (domain-verified via `/.well-known/mcp-registry-auth`; remote `https://iamskelo.com/adp/mcp-public`). `server.json` added. Repository description, homepage and topics updated. No listing grants access or commercial permission.
+
 ## License policy 1.1 and agent-deal-protocol 0.1.2 packages — 2026-12-26
 
 - New license policy: private and noncommercial use, research, development and testing are free; any commercial use is prohibited unless the rights holder gave prior express written approval. New SKELO-owned material is licensed under the SKELO ADP Non-Commercial License 1.0 (`LicenseRef-SKELO-NC-1.0`, [LICENSE](LICENSE), [DE](LICENSE.de.md)). This is not an open-source license.
